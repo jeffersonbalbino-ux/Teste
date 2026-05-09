@@ -6,3 +6,5 @@ def multiplicacao(a,b):
     return a*b
 def divisao(a,b):
     return a/b
+def parametros(a,b,c):
+    return (b^2)-4*a*c
