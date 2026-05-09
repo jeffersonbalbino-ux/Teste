@@ -1,1 +1,3 @@
-print(1+1)
+import funcoes
+print(funcoes.soma(9,10))
+
