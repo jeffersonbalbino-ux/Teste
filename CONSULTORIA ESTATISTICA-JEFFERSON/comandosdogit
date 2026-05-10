@@ -1,0 +1,256 @@
+# =========================================
+# CONFIGURAÇÃO
+# =========================================
+
+git config --global user.name "Seu Nome"
+# Define nome do usuário
+
+git config --global user.email "email@gmail.com"
+# Define email do usuário
+
+
+# =========================================
+# INICIAR REPOSITÓRIO
+# =========================================
+
+git init
+# Inicializa um repositório Git
+
+git clone URL
+# Clona um repositório do GitHub
+
+
+# =========================================
+# STATUS
+# =========================================
+
+git status
+# Mostra estado atual do repositório
+
+
+# =========================================
+# ADICIONAR ARQUIVOS
+# =========================================
+
+git add arquivo.py
+# Adiciona arquivo específico
+
+git add .
+# Adiciona todos os arquivos
+
+
+# =========================================
+# COMMIT
+# =========================================
+
+git commit -m "mensagem"
+# Cria commit com mensagem
+
+
+# =========================================
+# HISTÓRICO
+# =========================================
+
+git log
+# Mostra histórico completo
+
+git log --oneline
+# Histórico resumido
+
+
+# =========================================
+# BRANCHES
+# =========================================
+
+git branch
+# Lista branches
+
+git branch nova-branch
+# Cria branch
+
+git checkout nova-branch
+# Troca de branch
+
+git checkout -b nova-branch
+# Cria e troca ao mesmo tempo
+
+git branch -d nome
+# Remove branch
+
+
+# =========================================
+# COMPARAÇÕES
+# =========================================
+
+git diff
+# Mostra alterações atuais
+
+git diff main..dev
+# Compara branches
+
+git diff main dev -- arquivo.py
+# Compara arquivo entre branches
+
+git diff --name-only main..dev
+# Mostra apenas nomes dos arquivos diferentes
+
+git diff --stat main..dev
+# Resumo das diferenças
+
+
+# =========================================
+# VER ARQUIVO EM OUTRA BRANCH
+# =========================================
+
+git show dev:arquivo.py
+# Mostra versão do arquivo na branch dev
+
+
+# =========================================
+# REMOTOS / GITHUB
+# =========================================
+
+git remote add origin URL
+# Conecta ao GitHub
+
+git remote -v
+# Mostra links remotos
+
+git remote set-url origin URL
+# Troca URL do remoto
+
+git push -u origin main
+# Envia projeto ao GitHub
+
+git pull
+# Baixa atualizações do GitHub
+
+git fetch
+# Busca atualizações sem aplicar
+
+
+# =========================================
+# MERGE
+# =========================================
+
+git merge dev
+# Junta branch dev na atual
+
+
+# =========================================
+# RESET / DESFAZER
+# =========================================
+
+git restore arquivo.py
+# Descarta alterações do arquivo
+
+git reset HEAD arquivo.py
+# Remove arquivo do stage
+
+git reset --hard
+# Volta ao último commit apagando alterações
+
+git revert HASH
+# Desfaz commit criando outro commit
+
+
+# =========================================
+# APAGAR GIT LOCAL
+# =========================================
+
+Remove-Item -Recurse -Force .git
+# Remove Git da pasta (PowerShell)
+
+
+# =========================================
+# .gitignore
+# =========================================
+
+# Arquivo chamado .gitignore
+
+__pycache__/
+.ipynb_checkpoints/
+*_files/
+.quarto/
+*.csv
+
+# Ignora arquivos/pastas
+
+
+# =========================================
+# LISTAR ARQUIVOS RASTREADOS
+# =========================================
+
+git ls-files
+# Lista arquivos controlados pelo Git
+
+
+# =========================================
+# TAGS
+# =========================================
+
+git tag
+# Lista tags
+
+git tag v1.0
+# Cria tag
+
+
+# =========================================
+# STASH
+# =========================================
+
+git stash
+# Guarda alterações temporariamente
+
+git stash pop
+# Recupera alterações guardadas
+
+
+# =========================================
+# COMMITS ENTRE BRANCHES
+# =========================================
+
+git log main..dev
+# Commits da dev que não estão na main
+
+
+# =========================================
+# ATUALIZAR MAIN
+# =========================================
+
+git checkout main
+# Vai para branch main
+
+git pull
+# Atualiza branch main
+
+
+# =========================================
+# RENOMEAR BRANCH
+# =========================================
+
+git branch -M main
+# Renomeia branch atual para main
+
+
+# =========================================
+# QUARTO
+# =========================================
+
+quarto preview my.qmd
+# Abre preview do relatório
+
+quarto render my.qmd
+# Gera HTML/PDF final
+
+
+# =========================================
+# PYTHON / JUPYTER
+# =========================================
+
+pip install jupyter pyyaml ipykernel pandas numpy matplotlib
+# Instala bibliotecas principais
+
+jupyter notebook
+# Abre Jupyter Notebook
