@@ -10,3 +10,5 @@ def parametros(a,b,c):
     return (b^2)-4*a*c
 def quadrado(a):
     return(a^2)
+def equacao(a,b,c):
+    return(a+b*c)
